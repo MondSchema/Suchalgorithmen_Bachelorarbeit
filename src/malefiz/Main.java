@@ -130,7 +130,7 @@ public class Main {
             int goalFieldId = 121;
             int rolled = 0;
 
-            boolean playersMove = false;
+            boolean playersMove = true;
 
             Board board = new Board(nodeInfo, nodeConnections);
             DistanceMap distanceMap = new DistanceMap(board);
